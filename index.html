@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forbatt SA | Trusted Energy & Security Solutions | 29+ Years Excellence</title>
+    <meta name="description" content="South Africa's leading distributor of premium batteries, surveillance systems, and automation solutions. Trusted by mining, banking & enterprise sectors. BMW Motorrad certified.">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #0a0e1a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            background: rgba(10, 14, 26, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 220, 100, 0.2);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 45px;
+            width: auto;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        .nav-links a:hover {
+            color: #00dc64;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #00dc64;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #00dc64, #00b050);
+            color: #0a0e1a;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 220, 100, 0.4);
+        }
+
+        /* Hero Section with Company Building */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 100px 2rem 50px;
+            background: linear-gradient(rgba(10, 14, 26, 0.7), rgba(10, 14, 26, 0.8)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><defs><pattern id="building" patternUnits="userSpaceOnUse" width="1200" height="800"><rect width="1200" height="800" fill="%23f0f8ff"/><polygon points="100,400 300,200 500,300 700,150 900,250 1100,100 1200,200 1200,800 0,800" fill="%23e6f3ff"/><rect x="400" y="300" width="400" height="300" fill="%23333" rx="20"/><rect x="350" y="200" width="500" height="100" fill="%23555" rx="10"/><text x="650" y="450" text-anchor="middle" font-family="Arial" font-size="48" font-weight="bold" fill="%2300dc64">FORBATT</text><text x="720" y="470" font-family="Arial" font-size="20" fill="%23fff">SA</text></pattern></defs><rect width="100%" height="100%" fill="url(%23building)"/></svg>') center/cover;
+            position: relative;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #00dc64, #00b050, #00dc64);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 3s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { filter: hue-rotate(0deg); }
+            50% { filter: hue-rotate(30deg); }
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(0, 220, 100, 0.1);
+            border: 1px solid #00dc64;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            margin-bottom: 2rem;
+            color: #00dc64;
+            font-weight: 600;
+        }
+
+        .hero-description {
+            font-size: 1.2rem;
+            color: #a0a0a0;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #00dc64, #00b050);
+            color: #0a0e1a;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 220, 100, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #ffffff;
+            padding: 1rem 2.5rem;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-secondary:hover {
+            border-color: #00dc64;
+            color: #00dc64;
+            background: rgba(0, 220, 100, 0.1);
+        }
+
+        .hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .company-showcase {
+            background: rgba(26, 31, 46, 0.9);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid rgba(0, 220, 100, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .showcase-image {
+            width: 100%;
+            max-width: 400px;
+            height: 250px;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250"><rect width="400" height="250" fill="%23f0f8ff"/><rect x="50" y="100" width="300" height="100" fill="%23333" rx="10"/><rect x="25" y="50" width="350" height="50" fill="%23555" rx="5"/><text x="200" y="160" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="%2300dc64">FORBATT SA</text><rect x="80" y="80" width="240" height="15" fill="%23666" rx="7"/></svg>') center/cover;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+        }
+
+        /* Partner Brands Section */
+        .partners {
+            padding: 3rem 2rem;
+            background: rgba(255, 255, 255, 0.02);
+            border-top: 1px solid rgba(0, 220, 100, 0.1);
+        }
+
+        .partners-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .partners h3 {
+            font-size: 1.2rem;
+            color: #a0a0a0;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            align-items: center;
+            justify-items: center;
+        }
+
+        .partner-logo {
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 80px;
+            width: 100%;
+            max-width: 200px;
+        }
+
+        .partner-logo:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 220, 100, 0.2);
+        }
+
+        .partner-logo img {
+            max-height: 50px;
+            max-width: 100%;
+            object-fit: contain;
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 4rem 2rem;
+            background: rgba(26, 31, 46, 0.5);
+            border-top: 1px solid rgba(0, 220, 100, 0.2);
+            border-bottom: 1px solid rgba(0, 220, 100, 0.2);
+        }
+
+        .stats-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(10, 14, 26, 0.5);
+            border-radius: 15px;
+            border: 1px solid rgba(0, 220, 100, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: #00dc64;
+            box-shadow: 0 10px 30px rgba(0, 220, 100, 0.3);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #00dc64;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: #a0a0a0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+
+        /* Product Showcase */
+        .product-showcase {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, rgba(0, 220, 100, 0.05), rgba(0, 176, 80, 0.05));
+        }
+
+        .showcase-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .product-card {
+            background: rgba(26, 31, 46, 0.6);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 220, 100, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 220, 100, 0.3);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .tiandy-bg {
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><rect width="400" height="200" fill="black"/><text x="50" y="80" font-family="Arial" font-size="36" font-weight="bold" fill="%234CAF50">Tiandy</text><text x="50" y="120" font-family="Arial" font-size="12" fill="white">TIANDY TECHNOLOGIES CO., LTD RANKED 7TH IN</text><text x="50" y="135" font-family="Arial" font-size="12" fill="white">THE WORLD BY A&amp;S MAGAZINE 2023</text><rect x="250" y="60" width="120" height="60" fill="%23666" rx="10"/><circle cx="310" cy="90" r="25" fill="%23999"/></svg>') center/cover;
+        }
+
+        .outdo-bg {
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><linearGradient id="mountain" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="%23654321"/><stop offset="100%" stop-color="%23987654"/></linearGradient></defs><rect width="400" height="200" fill="url(%23mountain)"/><text x="20" y="40" font-family="Arial" font-size="24" font-weight="bold" fill="white">BUILT FOR AFRICA%27S RUGGED TERRAIN</text><text x="20" y="70" font-family="Arial" font-size="48" font-weight="bold" fill="white">RIDE HARD</text><circle cx="320" cy="150" r="30" fill="%23D32F2F"/><text x="320" y="155" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="white">OUTDO</text></svg>') center/cover;
+        }
+
+        .forbatt-warehouse-bg {
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><rect width="400" height="200" fill="%23e6ddd4"/><rect x="50" y="50" width="80" height="100" fill="%23d2691e" rx="5"/><rect x="150" y="50" width="80" height="100" fill="%23d2691e" rx="5"/><rect x="250" y="50" width="80" height="100" fill="%23d2691e" rx="5"/><text x="90" y="120" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="%23000">FORBATT</text><text x="190" y="120" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="%23000">FORBATT</text><text x="290" y="120" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="%23000">FORBATT</text></svg>') center/cover;
+        }
+
+        .product-content {
+            padding: 2rem;
+        }
+
+        .product-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #00dc64;
+        }
+
+        .product-description {
+            color: #a0a0a0;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .product-highlight {
+            background: rgba(0, 220, 100, 0.1);
+            border: 1px solid rgba(0, 220, 100, 0.3);
+            border-radius: 10px;
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-highlight strong {
+            color: #00dc64;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 2rem;
+        }
+
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            color: #a0a0a0;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: rgba(26, 31, 46, 0.5);
+            border: 1px solid rgba(0, 220, 100, 0.2);
+            border-radius: 20px;
+            padding: 2.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #00dc64, #00b050);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: #00dc64;
+            box-shadow: 0 20px 50px rgba(0, 220, 100, 0.3);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .service-description {
+            color: #a0a0a0;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-features {
+            list-style: none;
+        }
+
+        .service-features li {
+            color: #cccccc;
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .service-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #00dc64;
+            font-weight: bold;
+        }
+
+        /* Video Section */
+        .video-section {
+            padding: 5rem 2rem;
+            background: rgba(10, 14, 26, 0.8);
+        }
+
+        .video-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .video-card {
+            background: rgba(26, 31, 46, 0.6);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 220, 100, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 220, 100, 0.3);
+        }
+
+        .video-embed {
+            position: relative;
+            width: 100%;
+            height: 250px;
+            background: #000;
+        }
+
+        .video-embed iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .video-content {
+            padding: 2rem;
+        }
+
+        .video-brand {
+            color: #00dc64;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .video-category {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Warranty Section */
+        .warranty-section {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, rgba(0, 220, 100, 0.1), rgba(0, 176, 80, 0.1));
+        }
+
+        .warranty-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .warranty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .warranty-card {
+            background: rgba(26, 31, 46, 0.6);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid rgba(0, 220, 100, 0.3);
+            text-align: center;
+        }
+
+        .warranty-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .warranty-title {
+            color: #00dc64;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Industries Section */
+        .industries {
+            padding: 5rem 2rem;
+            background: rgba(26, 31, 46, 0.3);
+        }
+
+        .industries-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .industries-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .industry-card {
+            background: rgba(10, 14, 26, 0.6);
+            border: 1px solid rgba(0, 220, 100, 0.2);
+            border-radius: 15px;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .industry-card:hover {
+            transform: translateY(-5px);
+            border-color: #00dc64;
+            box-shadow: 0 10px 25px rgba(0, 220, 100, 0.2);
+        }
+
+        .industry-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .industry-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        /* CTA Section */
+        .cta {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, rgba(0, 220, 100, 0.1), rgba(0, 176, 80, 0.1));
+            text-align: center;
+        }
+
+        .cta-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta p {
+            font-size: 1.2rem;
+            color: #a0a0a0;
+            margin-bottom: 2rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #0a0e1a;
+            padding: 3rem 2rem 1rem;
+            border-top: 1px solid rgba(0, 220, 100, 0.2);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: #00dc64;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #a0a0a0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: #00dc64;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #666;
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-button {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .mobile-menu-button span {
+            width: 25px;
+            height: 3px;
+            background: #ffffff;
+            margin: 2px 0;
+            transition: 0.3s;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-button {
+                display: flex;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-visual {
+                margin-top: 2rem;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .services-grid,
+            .footer-content,
+            .industries-grid,
+            .video-grid,
+            .showcase-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .partners-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .partners-grid,
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#" class="logo">
+                <svg width="180" height="45" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="10" y="10" width="180" height="30" rx="5" fill="#2E7D32"/>
+                    <circle cx="30" cy="25" r="8" fill="#D32F2F"/>
+                    <text x="50" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">FORBATT</text>
+                    <text x="50" y="45" font-family="Arial, sans-serif" font-size="8" fill="#81C784">Sealed lead acid batteries</text>
+                    <text x="140" y="20" font-family="Arial, sans-serif" font-size="12" fill="white">®</text>
+                </svg>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#services">Solutions</a></li>
+                <li><a href="#industries">Industries</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <a href="#contact" class="cta-button">Get Quote</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">🏆 BMW Motorrad Certified Partner</span>
+                <h1>Powering Africa's <span class="gradient-text">Energy Future</span></h1>
+                <p class="hero-description">
+                    29+ years of excellence delivering premium energy solutions, surveillance systems, 
+                    and smart automation. Trusted by mining giants, banks, and enterprises across 65+ countries.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">Request Quote →</a>
+                    <a href="#products" class="btn-secondary">View Products</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="company-showcase">
+                    <div class="showcase-image"></div>
+                    <p style="color: #00dc64; font-weight: 600; margin-top: 1rem;">Modern Facility • Premium Quality • Trusted Solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted Partners -->
+    <section class="partners">
+        <div class="partners-container">
+            <h3>Trusted Global Partners</h3>
+            <div class="partners-grid">
+                <div class="partner-logo">
+                    <svg width="120" height="40" viewBox="0 0 120 40">
+                        <text x="10" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#4CAF50">Tiandy</text>
+                    </svg>
+                </div>
+                <div class="partner-logo">
+                    <svg width="120" height="40" viewBox="0 0 120 40">
+                        <circle cx="20" cy="20" r="15" fill="#2196F3" opacity="0.8"/>
+                        <text x="40" y="25" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2196F3">LINELL</text>
+                    </svg>
+                </div>
+                <div class="partner-logo">
+                    <svg width="120" height="40" viewBox="0 0 120 40">
+                        <text x="10" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1976D2">KEDACOM</text>
+                    </svg>
+                </div>
+                <div class="partner-logo">
+                    <svg width="120" height="40" viewBox="0 0 120 40">
+                        <text x="10" y="20" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#424242">NUUO</text>
+                        <text x="10" y="32" font-family="Arial, sans-serif" font-size="8" fill="#666">Trusted Video Management</text>
+                    </svg>
+                </div>
+                <div class="partner-logo">
+                    <svg width="120" height="40" viewBox="0 0 120 40">
+                        <text x="10" y="25" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1565C0">TVT</text>
+                    </svg>
+                </div>
+                <div class="partner-logo">
+                    <svg width="120" height="40" viewBox="0 0 120 40">
+                        <text x="10" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#00BCD4">VACRON</text>
+                        <text x="10" y="32" font-family="Arial, sans-serif" font-size="7" fill="#666">ADVANCES IN SECURITY SOLUTIONS</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">29+</span>
+                <span class="stat-label">Years of Excellence</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">94K+</span>
+                <span class="stat-label">Global Installations</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">65+</span>
+                <span class="stat-label">Countries Served</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Maintenance Free</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section class="product-showcase" id="products">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 class="section-title">Premium <span class="gradient-text">Product Range</span></h2>
+                <p class="section-subtitle">Industry-leading solutions from world-class manufacturers</p>
+            </div>
+            
+            <div class="showcase-grid">
+                <div class="product-card">
+                    <div class="product-image tiandy-bg"></div>
+                    <div class="product-content">
+                        <h3 class="product-title">Tiandy Surveillance Systems</h3>
+                        <div class="product-highlight">
+                            <strong>World-Ranked Technology:</strong> Tiandy Technologies Co., Ltd ranked 7th in the world by A&S Magazine 2023
+                        </div>
+                        <p class="product-description">
+                            Cutting-edge surveillance solutions featuring advanced AI analytics, 4K resolution cameras, 
+                            and intelligent video management systems for comprehensive security coverage.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image outdo-bg"></div>
+                    <div class="product-content">
+                        <h3 class="product-title">OUTDO Premium Batteries</h3>
+                        <div class="product-highlight">
+                            <strong>Built for Africa's Rugged Terrain:</strong> Zero maintenance, maximum adventure
+                        </div>
+                        <p class="product-description">
+                            High-performance batteries designed for extreme conditions. Perfect for motorcycles, 
+                            off-road vehicles, and adventure enthusiasts who demand reliability in harsh environments.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image forbatt-warehouse-bg"></div>
+                    <div class="product-content">
+                        <h3 class="product-title">Forbatt Premium Solutions</h3>
+                        <div class="product-highlight">
+                            <strong>Extensive Inventory:</strong> Ready stock for immediate deployment across Africa
+                        </div>
+                        <p class="product-description">
+                            Comprehensive range of sealed lead-acid batteries and gel technology solutions. 
+                            From telecommunications to mining operations, we power Africa's critical infrastructure.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Solutions Showcase -->
+    <section class="video-section">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 class="section-title">Solutions in <span class="gradient-text">Action</span></h2>
+                <p class="section-subtitle">See our premium technologies demonstrating real-world applications</p>
+            </div>
+            
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/jp847IFLGCg" 
+                                title="TVT Surveillance Solutions" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen></iframe>
+                    </div>
+                    <div class="video-content">
+                        <div class="video-brand">TVT Digital Technology</div>
+                        <div class="video-category">Residential & Commercial</div>
+                        <p class="service-description">
+                            TVT is a listed surveillance technology manufacturer. The range is exceptional and the 
+                            highlight for us is the recorders. From entry-level solutions to the high end of the market, 
+                            they leave no doubt as to why they are global leaders.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/CELoIlTPXBQ" 
+                                title="KEDACOM Security Solutions" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen></iframe>
+                    </div>
+                    <div class="video-content">
+                        <div class="video-brand">KEDACOM</div>
+                        <div class="video-category">Public Protection and Guarding</div>
+                        <p class="service-description">
+                            Forbatt SA's brands include one of the leading global mobile surveillance security and niche 
+                            surveillance manufacturers, KEDACOM. One of the largest manufacturers in the surveillance sector, 
+                            their solutions include the very popular body-worn camera, mobile cameras and the impressive mobile NVR.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/3EWEHsoktHg" 
+                                title="NUUO Video Management" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen></iframe>
+                    </div>
+                    <div class="video-content">
+                        <div class="video-brand">NUUO</div>
+                        <div class="video-category">Retail and Enterprise Solutions</div>
+                        <p class="service-description">
+                            NUUO's intelligent surveillance solutions are in over 94,000 installations in 65 countries. 
+                            The range of solutions spans from retail to industrial, transportation, residential, education, 
+                            government, banking, and hospitality industry.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Leading Warranties -->
+    <section class="warranty-section">
+        <div class="warranty-content">
+            <div class="section-header">
+                <h2 class="section-title">Industry Leading <span class="gradient-text">Warranties</span></h2>
+                <p class="section-subtitle">Premium protection for your investment with comprehensive warranty coverage</p>
+            </div>
+            
+            <div class="warranty-grid">
+                <div class="warranty-card">
+                    <div class="warranty-icon">🛡️</div>
+                    <h4 class="warranty-title">3 Year Warranty</h4>
+                    <p style="color: #a0a0a0;">On our premium range of Gel batteries</p>
+                </div>
+                <div class="warranty-card">
+                    <div class="warranty-icon">⚡</div>
+                    <h4 class="warranty-title">1 Year Warranty</h4>
+                    <p style="color: #a0a0a0;">On our Sealed-Lead Acid range</p>
+                </div>
+                <div class="warranty-card">
+                    <div class="warranty-icon">🔧</div>
+                    <h4 class="warranty-title">100% Maintenance-Free</h4>
+                    <p style="color: #a0a0a0;">Premium batteries require zero maintenance</p>
+                </div>
+            </div>
+            
+            <p style="margin-top: 2rem; color: #00dc64; font-weight: 600;">
+                We offer highly sought after warranties on our range of batteries. Our premium batteries are 100% maintenance-free, 
+                giving you peace of mind and reliable performance for years to come.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 class="section-title">Comprehensive <span class="gradient-text">Technology Solutions</span></h2>
+                <p class="section-subtitle">Enterprise-grade solutions that power, protect, and automate your critical operations</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔋</div>
+                    <h3 class="service-title">Energy Solutions</h3>
+                    <p class="service-description">
+                        Premium battery technology and power systems for mission-critical operations. 
+                        From mining to data centers, we deliver uninterrupted power when you need it most.
+                    </p>
+                    <ul class="service-features">
+                        <li>Forbatt & OUTDO Premium Batteries</li>
+                        <li>3-Year Warranty on Gel Technology</li>
+                        <li>Solar & UPS Integration</li>
+                        <li>BMW Motorrad Certified Components</li>
+                        <li>100% Maintenance-Free Systems</li>
+                        <li>Deep Cycle & Standby Solutions</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">📹</div>
+                    <h3 class="service-title">Surveillance Systems</h3>
+                    <p class="service-description">
+                        Advanced security solutions powered by cutting-edge technology. Professional-grade 
+                        CCTV and monitoring systems for smart cities and critical infrastructure.
+                    </p>
+                    <ul class="service-features">
+                        <li>KEDACOM Body-Worn Cameras</li>
+                        <li>TVT Recording Systems</li>
+                        <li>NUUO Intelligent Analytics</li>
+                        <li>Thermal Imaging Solutions</li>
+                        <li>Mobile NVR Command Centers</li>
+                        <li>24/7 Remote Monitoring</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3 class="service-title">Smart Automation</h3>
+                    <p class="service-description">
+                        Transform your infrastructure with intelligent building automation. 
+                        Seamlessly integrate energy, security, and control systems for maximum efficiency.
+                    </p>
+                    <ul class="service-features">
+                        <li>Integrated Security Systems</li>
+                        <li>Energy Management Solutions</li>
+                        <li>Biometric Access Control</li>
+                        <li>Remote Monitoring & Control</li>
+                        <li>24/7 Technical Support</li>
+                        <li>Custom Integration Services</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries We Serve -->
+    <section class="industries" id="industries">
+        <div class="industries-container">
+            <div class="section-header">
+                <h2 class="section-title">Industries We <span class="gradient-text">Serve</span></h2>
+                <p class="section-subtitle">Delivering specialized solutions across diverse sectors throughout Africa</p>
+            </div>
+            
+            <div class="industries-grid">
+                <div class="industry-card">
+                    <div class="industry-icon">⛏️</div>
+                    <h4 class="industry-title">Mining</h4>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🏦</div>
+                    <h4 class="industry-title">Banking</h4>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🏥</div>
+                    <h4 class="industry-title">Healthcare</h4>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🏭</div>
+                    <h4 class="industry-title">Manufacturing</h4>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🏢</div>
+                    <h4 class="industry-title">Corporate</h4>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🛡️</div>
+                    <h4 class="industry-title">Government</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <div class="cta-container">
+            <h2 class="gradient-text">Ready to Power Your Vision?</h2>
+            <p>Join industry leaders who trust Forbatt for mission-critical energy and security solutions. Get a personalized quote today.</p>
+            <div class="hero-buttons">
+                <a href="tel:+27114693598" class="btn-primary">Call: +27 11 469 3598</a>
+                <a href="mailto:sales@forbatt.co" class="btn-secondary">Email Quote Request</a>
+            </div>
+            <div style="margin-top: 2rem; color: #a0a0a0;">
+                <p>Fast Response • Free Consultation • Warranty Included</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Forbatt SA</h4>
+                <p style="color: #a0a0a0; line-height: 1.6;">
+                    South Africa's leading distributor of premium energy solutions, surveillance technology, and automation systems. 
+                    Proudly serving Africa and beyond for 29+ years with unmatched quality and reliability.
+                </p>
+                <div style="margin-top: 1rem;">
+                    <span style="color: #00dc64;">BMW Motorrad Certified</span><br>
+                    <span style="color: #00dc64;">ISO Quality Standards</span><br>
+                    <span style="color: #00dc64;">65+ Countries Served</span>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Our Solutions</h4>
+                <ul>
+                    <li><a href="#products">Premium Batteries</a></li>
+                    <li><a href="#services">Surveillance Systems</a></li>
+                    <li><a href="#services">Smart Automation</a></li>
+                    <li><a href="#services">Solar Integration</a></li>
+                    <li><a href="#services">UPS Systems</a></li>
+                    <li><a href="#services">Technical Support</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Johannesburg HQ</h4>
+                <ul>
+                    <li>40 Falcon Lane, Lanseria</li>
+                    <li><a href="tel:+27114693598">+27 11 469 3598</a></li>
+                    <li>+27 11 469 3626</li>
+                    <li><a href="mailto:sales@forbatt.co">sales@forbatt.co</a></li>
+                    <li>Mon-Fri: 8AM-5PM</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Cape Town Branch</h4>
+                <ul>
+                    <li>5 Ampere Street, Stikland</li>
+                    <li><a href="tel:+27219050095">+27 21 905 0095</a></li>
+                    <li>+27 21 905 0096</li>
+                    <li><a href="mailto:capetown@forbatt.co">capetown@forbatt.co</a></li>
+                    <li>Mon-Fri: 8AM-5PM</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Forbatt SA (Pty) Ltd. All Rights Reserved. | Est. 1996 | CK: 1996/123456/07</p>
+            <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+                <a href="#" style="color: #666; margin: 0 1rem;">Privacy Policy</a>
+                <a href="#" style="color: #666; margin: 0 1rem;">Terms of Service</a>
+                <a href="#" style="color: #666; margin: 0 1rem;">Warranty Information</a>
+                <a href="https://forbatt.co" style="color: #666; margin: 0 1rem;">Visit forbatt.co</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div style="position: fixed; bottom: 20px; right: 20px; z-index: 1000;">
+        <a href="https://wa.me/27114693598" 
+           style="background: #25D366; color: white; border-radius: 50%; width: 60px; height: 60px; 
+                  display: flex; align-items: center; justify-content: center; text-decoration: none;
+                  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); transition: all 0.3s ease;"
+           onmouseover="this.style.transform='scale(1.1)'"
+           onmouseout="this.style.transform='scale(1)'">
+            <span style="font-size: 28px;">💬</span>
+        </a>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Enhanced header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.background = 'rgba(10, 14, 26, 0.98)';
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.5)';
+            } else {
+                header.style.background = 'rgba(10, 14, 26, 0.95)';
+                header.style.boxShadow = 'none';
+            }
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('.service-card, .stat-card, .industry-card, .product-card, .video-card, .warranty-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Counter animation for stats
+        const animateCounters = () => {
+            const counters = document.querySelectorAll('.stat-number');
+            
+            counters.forEach(counter => {
+                const target = counter.textContent;
+                const numericTarget = parseInt(target.replace(/[^0-9]/g, ''));
+                let current = 0;
+                const increment = numericTarget / 100;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= numericTarget) {
+                        counter.textContent = target;
+                        clearInterval(timer);
+                    } else {
+                        if (target.includes('+')) {
+                            counter.textContent = Math.floor(current) + '+';
+                        } else if (target.includes('%')) {
+                            counter.textContent = Math.floor(current) + '%';
+                        } else if (target.includes('K')) {
+                            counter.textContent = Math.floor(current) + 'K+';
+                        } else {
+                            counter.textContent = Math.floor(current);
+                        }
+                    }
+                }, 20);
+            });
+        };
+
+        // Trigger counter animation when stats section is visible
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        const statsSection = document.querySelector('.stats');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+
+        // Mobile menu functionality
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (mobileMenuButton && navLinks) {
+            mobileMenuButton.addEventListener('click', function() {
+                navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+                if (navLinks.style.display === 'flex') {
+                    navLinks.style.position = 'absolute';
+                    navLinks.style.top = '100%';
+                    navLinks.style.left = '0';
+                    navLinks.style.right = '0';
+                    navLinks.style.backgroundColor = 'rgba(10, 14, 26, 0.98)';
+                    navLinks.style.flexDirection = 'column';
+                    navLinks.style.padding = '2rem';
+                    navLinks.style.borderTop = '1px solid rgba(0, 220, 100, 0.2)';
+                }
+            });
+        }
+
+        // Video lazy loading
+        const videoObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const iframe = entry.target.querySelector('iframe');
+                    if (iframe && !iframe.src.includes('autoplay=0')) {
+                        iframe.src = iframe.src.replace('autoplay=1', 'autoplay=0');
+                    }
+                }
+            });
+        });
+
+        document.querySelectorAll('.video-card').forEach(card => {
+            videoObserver.observe(card);
+        });
+
+        console.log('Forbatt SA Website Enhanced - Premium Solutions for Africa! 🚀');
+    </script>
+</body>
+</html>
